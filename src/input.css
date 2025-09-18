@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Preline UI */
+@import "tailwindcss";
+
+
+/* Importar Preline después de Tailwind */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* @import "../node_modules/preline/variants.css"; */
+@import "../node_modules/preline/variants.css";
+
+
+/* Estilos base personalizados */
+@layer base {
+
+    button:not(:disabled),
+    [role="button"]:not(:disabled) {
+        cursor: pointer;
+    }
+}
+
+/* crear variables  */
+
+@theme {
+    --color-body: #070f2b;
+    --color-cards: rgba(255, 191, 0, 0.48);
+}
+
+/* estylos saga saiyan */
+@import "./style/saga-saiyan.css"
